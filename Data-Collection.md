@@ -34,9 +34,8 @@
 
 - `regionCopy` = must be the same value as `region`
 
-**Timestamp**
-- Start: 01.01.2022
-- End: today / current day
+> [!WARNING]
+> We need to limit the Data to the timerange between `01.01.2022` and `today`
 
 ***
 
