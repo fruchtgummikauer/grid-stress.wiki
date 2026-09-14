@@ -34,6 +34,9 @@
 
 - `regionCopy` = must be the same value as `region`
 
+**Timestamp**
+- Start: 01.01.2022
+- End: today / current day
 
 ***
 
@@ -48,3 +51,16 @@
 - https://api-portal.netztransparenz.de/
 - [Swagger UI](https://api-portal.netztransparenz.de/public-swagger-ui)
 - [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
+
+⚠️ We need to use **both reBAPs **(deficit and surplus) - the `e` in reBAP stands for "einheitlich" = **uniform**
+The price should be the same, but we need to check this before deciding.
+
+### reBAP
+- Group: Data - Balancing capacity
+- `datatype`: **reBAP**
+- `product`: **Qualitaetsgesichert**
+- `dateFrom`: 01.01.2022
+- `dateTo`: today / current day
+
+
+
