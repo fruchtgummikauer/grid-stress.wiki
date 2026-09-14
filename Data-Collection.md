@@ -44,6 +44,6 @@
 - Download Page (reBAP): https://www.netztransparenz.de/de-de/Regelenergie/Ausgleichsenergiepreis/reBAP
 
 ## API
-- ℹ️ **Free** Registration required
+- ℹ️ **Free** Registration required | [SignUp here](https://api-portal.netztransparenz.de/registration)
 - https://api-portal.netztransparenz.de/
 - [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
