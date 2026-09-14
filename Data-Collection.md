@@ -11,16 +11,16 @@
   - **quarterhour** or **hour**
 - `filter` = category of observations
   - **Power Generation**:
-    - 1225 = Wind Offshore
-    - 4067 = Wind Onshore
-    - 4068 = Solar
+    - `1225` = Wind Offshore
+    - `4067` = Wind Onshore
+    - `4068` = Solar
   -  **Power Consumption**:
-    - 410 = Grid Load (Consumption)
-    - 4359 = Residual Load (Consumption)
+    - `410` = Grid Load (Consumption)
+    - `4359` = Residual Load (Consumption)
   - **Official Forecast**
-    - 5097 = Forecast Wind + Solar
+    - `5097` = Forecast Wind + Solar
     - 122 = Total Forecast (should be the same but contains _"other"_ as well ⚠️
 - `filtercopy` = must be the same value as `filter`
 - `region` = zone of powergrid operation
-  - DE = Germany
+  - `DE` = Germany
 - `regionCopy` = must be the same value as `region`
