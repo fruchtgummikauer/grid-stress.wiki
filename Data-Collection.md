@@ -46,4 +46,5 @@
 ## API
 - ℹ️ **Free** Registration required | [SignUp here](https://api-portal.netztransparenz.de/registration)
 - https://api-portal.netztransparenz.de/
+- [Swagger UI](https://api-portal.netztransparenz.de/public-swagger-ui)
 - [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
