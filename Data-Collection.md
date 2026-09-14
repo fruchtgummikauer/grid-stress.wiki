@@ -7,7 +7,7 @@
 - https://smard.api.bund.dev/
 - [Github Documentation](https://github.com/bundesAPI/smard-api)
 
-### Filter
+### Filter for Generation & Consumption
 - `resolution` = frequency of observations
   - **quarterhour** or **hour**
 
@@ -51,11 +51,21 @@
 - https://api-portal.netztransparenz.de/
 - [Swagger UI](https://api-portal.netztransparenz.de/public-swagger-ui)
 - [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
+- [API Documentation PDF](https://www.netztransparenz.de/cdn/files/21370286-9832-472d-5388-08dedb4f1fc1/dokumentation-webserviceapi-netztransparenz_v1.25.pdf)
 
 ⚠️ We need to use **both reBAPs** (deficit and surplus) - the `e` in reBAP stands for "einheitlich" = **uniform**.
 The price should be the same, but we need to check this before deciding.
 
-### reBAP
+
+
+
+
+### Filter for reBAP
+
+Description API endpoint | {data} | {product}
+-- | -- | --
+reBAP deficit / surplus  | nrvsaldo/reBAP | Qualitaetsgesichert
+
 - Group: Data - Balancing capacity
 - `datatype`: **reBAP**
 - `product`: **Qualitaetsgesichert**
