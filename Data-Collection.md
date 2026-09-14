@@ -24,7 +24,7 @@
 
 **Official Forecast**
   - `5097` = Forecast Wind + Solar
-  - 122 = Total Forecast (should be the same but contains _"other"_ as well ⚠️
+  - 122 = Total Forecast (should be the same but contains _"other"_ as well) ⚠️
 
 
 **Region**:
