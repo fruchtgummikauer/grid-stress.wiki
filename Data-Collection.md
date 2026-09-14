@@ -11,6 +11,7 @@
   - **quarterhour** or **hour**
 
 - `filter` = category of observations
+- `filtercopy` = must be the same value as `filter`
 
 **Power Generation**:
   - `1225` = Wind Offshore
@@ -25,7 +26,6 @@
   - `5097` = Forecast Wind + Solar
   - 122 = Total Forecast (should be the same but contains _"other"_ as well ⚠️
 
-- `filtercopy` = must be the same value as `filter`
 
 **Region**:
 - `region` = zone of powergrid operation
