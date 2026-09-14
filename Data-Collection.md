@@ -52,7 +52,7 @@
 - [Swagger UI](https://api-portal.netztransparenz.de/public-swagger-ui)
 - [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
 
-⚠️ We need to use **both reBAPs** (deficit and surplus) - the `e` in reBAP stands for "einheitlich" = **uniform**
+⚠️ We need to use **both reBAPs** (deficit and surplus) - the `e` in reBAP stands for "einheitlich" = **uniform**.
 The price should be the same, but we need to check this before deciding.
 
 ### reBAP
