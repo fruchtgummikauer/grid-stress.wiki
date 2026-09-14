@@ -55,10 +55,6 @@
 ⚠️ We need to use **both reBAPs** (deficit and surplus) - the `e` in reBAP stands for "einheitlich" = **uniform**.
 The price should be the same, but we need to check this before deciding.
 
-
-
-
-
 ### Filter for reBAP
 
 Description API endpoint | {data} | {product}
@@ -71,5 +67,14 @@ reBAP deficit / surplus  | nrvsaldo/reBAP | Qualitaetsgesichert
 - `dateFrom`: 01.01.2022
 - `dateTo`: today / current day
 
+***
 
+# 🤷(Optional) Markstammdatenregister MaStR
+<img width="800" alt="mastr_detail" src="https://github.com/user-attachments/assets/c747067a-1852-4319-b08d-ec265e5b0c03"/>
+- Database for installed powerplant capacity (only necessary if we want to do sidequests on this)
+- Link: https://www.marktstammdatenregister.de/MaStR
+- Download Portal: https://www.smard.de/home/downloadcenter/download-marktdaten/
 
+## API
+- [Public API Endpoints](https://marktstammdaten.api.bund.dev/index.html) Only for single observations
+- [SOAP API Endpoint Documentation](https://www.marktstammdatenregister.de/MaStRHilfe/files/webdienst/2026-04-01%20Dokumentation%20MaStR%20Webdienste%20V26.1.pdf) For data collection
