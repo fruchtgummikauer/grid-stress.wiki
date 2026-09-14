@@ -34,7 +34,7 @@
 
 - `regionCopy` = must be the same value as `region`
 
-> [!WARNING]
+> [!IMPORTANT]
 > We need to limit the Data to the timerange between `01.01.2022` and `today`
 
 ***
