@@ -69,8 +69,10 @@ reBAP deficit / surplus  | nrvsaldo/reBAP | Qualitaetsgesichert
 
 ***
 
-# 🤷(Optional) Markstammdatenregister MaStR
+# (Optional) Markstammdatenregister MaStR
+
 <img width="800" alt="mastr_detail" src="https://github.com/user-attachments/assets/c747067a-1852-4319-b08d-ec265e5b0c03"/>
+
 - Database for installed powerplant capacity (only necessary if we want to do sidequests on this)
 - Link: https://www.marktstammdatenregister.de/MaStR
 - Download Portal: https://www.smard.de/home/downloadcenter/download-marktdaten/
