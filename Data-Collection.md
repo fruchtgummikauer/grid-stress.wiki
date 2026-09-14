@@ -27,6 +27,7 @@
 
 - `filtercopy` = must be the same value as `filter`
 
+**Region**:
 - `region` = zone of powergrid operation
   - `DE` = Germany
 
