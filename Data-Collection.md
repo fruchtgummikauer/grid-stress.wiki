@@ -2,6 +2,7 @@
 - Official German powergrid operator data
 - Link: https://www.smard.de/
 - Download Portal: https://www.smard.de/home/downloadcenter/download-marktdaten/
+
 ## API
 - https://smard.api.bund.dev/
 - [Github Documentation](https://github.com/bundesAPI/smard-api)
@@ -32,3 +33,17 @@
   - `DE` = Germany
 
 - `regionCopy` = must be the same value as `region`
+
+
+***
+
+# Netztransparenz.de
+- Data of the 4 German **T**ransmission **S**ystem **O**perators (**TSOs**)
+- We use this for data on _redispatch_ cost in volume
+- Link: https://www.netztransparenz.de/de-de/
+- Download Page (reBAP): https://www.netztransparenz.de/de-de/Regelenergie/Ausgleichsenergiepreis/reBAP
+
+## API
+- ℹ️ **Free** Registration required
+- https://api-portal.netztransparenz.de/
+- [API Documentation](https://api-portal.netztransparenz.de/api-documentation)
