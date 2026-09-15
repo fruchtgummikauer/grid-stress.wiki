@@ -25,7 +25,8 @@
 
 **Official Forecast**
   - `5097` = Forecast Wind + Solar
-  - 122 = Total Forecast (should be the same but contains _"other"_ as well) ⚠️
+  - `411` = Forecast Grid Load (☝️ this filter is not documented in the official doc - we reverse engineered it)
+  - `4362` = Forecast Residual Load (☝️ this filter is not documented in the official doc - we reverse engineered it)
 
 
 **Region**:
