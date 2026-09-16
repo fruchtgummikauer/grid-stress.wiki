@@ -34,8 +34,7 @@
 # Residual Load
 - The delta that remains after subtracting `Grid Load` from `Power Generation of Solar & Wind` 🌞🌬️ 
 - `Residual Load = Grid Load - Generation (Sun/Wind)`
-
-[in depth explanation](https://www.smard.de/en/204142-204142)
+- [in depth explanation](https://www.smard.de/en/204142-204142)
 
 - results:
   - ✅ **0**: generation is equal to consumption
