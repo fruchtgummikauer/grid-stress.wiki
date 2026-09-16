@@ -1,3 +1,28 @@
+# Branch and commit convention
+## Branches
+[Conventional Branches Helper](https://conventionalbranch.org/)
+
+- `feature/` (or `feat/`): For new features (e.g., `feature/add-eda`, `feat/add-eda`)
+- `bugfix/` (or `fix/`): For bug fixes (e.g., `bugfix/fix-smard-api`, `fix/api`)
+- `chore/`: For non-code tasks like dependency, docs updates (e.g., `chore/update-dependencies`)
+
+
+## Commits
+[Conventional Commits Helper](https://www.conventionalcommits.org/en/v1.0.0/)
+- `feat` Commits that `add`, `adjust `or `remove` a feature to/of/from the notebook
+- `fix` Commits that `fix` a notebook bug of a preceded feat commit
+- `refactor` Commits that rewrite or restructure code without altering API or UI behavior
+- `perf` Commits are special type of refactor commits that specifically improve performance
+- `style` Commits that address code style (e.g., white-space, formatting, missing semi-colons) and do not affect application behavior
+- `test` Commits that add missing tests or correct existing ones
+- `docs` Commits that exclusively affect documentation
+- `build` Commits that affect build-related components such as build tools, dependencies, project version, ...
+- `chore` Commits that represent tasks like initial commit, modifying .gitignore, ...
+
+
+***
+
+
 # Starting a new feature branch
 
 ```shell
@@ -20,6 +45,9 @@ git push -u origin feature/your-feature-name
 
 # → Open a Pull Request on GitHub
 ```
+
+***
+
 
 # Update your branch with the latest main
 ## Option A: Merge (Safe - preserves history)
@@ -52,6 +80,9 @@ git rebase origin/main
 
 git push --force-with-lease  # required after rebase
 ```
+
+***
+
 
 # Pull Requests
 ```shell
