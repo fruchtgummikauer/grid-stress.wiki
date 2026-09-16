@@ -1,3 +1,29 @@
+# Date Range
+> [!IMPORTANT]
+> We need to limit the data to the timerange
+
+Why?
+**Redispatch** had a hard regime break on `01.10.2021`
+- "Redispatch 2.0" folded renewables and plants ≥ 100 kW into the redispatch regime, replacing the old _"Einspeisemanagement"_
+- Pre and post 2021 redispatch **volumes** are not comparable => we are dropping this feature and are **not using** `redispatch-volume`
+
+**COVID & Gas Crisis (2019 & 2022)**
+- 2019: load patterns shifted due to COVID (ℹ️ shouldn't affect the model very much)
+- 2022: gas crisis + French nuclear outages = **non-typical dispatch data** (⚠️ this could be a problem due to very high prices/demand)
+
+**Wind & Solar Capacity**
+- ~ doubled over the full SMARD timerange (2015 - today)
+- older data describes a different system. we should not go back to far
+
+Testing two time-ranges for our training window:
+- 01.01.2019 - today
+- 01.01.2022 - today
+- Evaluate both
+
+
+***
+
+
 # SMARD.de
 - Official German powergrid operator data
 - Link: https://www.smard.de/
@@ -34,9 +60,6 @@
   - `DE` = Germany
 
 - `regionCopy` = must be the same value as `region`
-
-> [!IMPORTANT]
-> We need to limit the Data to the timerange between `01.01.2022` and `today`
 
 ***
 
