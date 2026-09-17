@@ -102,3 +102,16 @@ git branch -d feature/your-branch-name
 # Clean up stale remote-tracking references (optional but tidy)
 git fetch --prune
 ```
+
+
+***
+
+
+# Notebook Merge Conflicts
+
+When a merge conflict occurs
+
+Run the following command to open the merge tool:
+```shell
+nbdime mergetool
+```
