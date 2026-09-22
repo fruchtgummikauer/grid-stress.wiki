@@ -54,6 +54,10 @@ Testing two time-ranges for our training window:
   - `411` = Forecast Grid Load (☝️ this filter is missing in the official doc - we reverse engineered it)
   - `4362` = Forecast Residual Load (☝️ this filter is missing in the official doc - we reverse engineered it)
 
+**Installed Capacity [MW]**:
+  - `4076` = Capacity Wind Offshore
+  - `186` = Capacity Wind Onshore
+  - `188` = Capacity Solar
 
 **Region**:
 - `region` = zone of powergrid operation
